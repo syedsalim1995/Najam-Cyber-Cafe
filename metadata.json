@@ -1,0 +1,7 @@
+{
+  "name": "Najam Cyber Cafe & Xerox",
+  "description": "A professional digital service hub providing Xerox, Printing, Aadhaar, PAN, and Government CSC services in both English and Hindi.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
